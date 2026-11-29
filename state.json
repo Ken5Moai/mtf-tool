@@ -520,6 +520,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-11-28 20:07",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -2261,6 +2270,26 @@
    "change_h24": 714,
    "early_buyers": [
     "2K99nFAs4CBtsa46iQEL6E8utARdCQEzbF7PXr7Xj7T7"
+   ]
+  },
+  "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": {
+   "seen": 1795896514,
+   "change_h24": 1166,
+   "early_buyers": [
+    "47Yp9P23Yd689kF5LX7UnV2kvWAFcMinKfp4K87ScmVz",
+    "AYgKCUoAMCGD2FvXkmFFjnGGfAmWh7rmGvnjRxyCNnCc",
+    "BjZuefhNiAVoRzyJEnTmK5eWbBUZRg3zRPNmpV9pVYfA",
+    "BrJ4QQkfXZ1JcekPExTVhNPHPSu4ykrtFkE4oSXo7HdA",
+    "DiVono88PZUKM175SrEr9kKV8phkKgtupPu9ztYVMVnH",
+    "J8Boj9QoyZGGLMHYTqpNGHne5a4sfA3352nwkik2yDE2"
+   ]
+  },
+  "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": {
+   "seen": 1795896549,
+   "change_h24": 466,
+   "early_buyers": [
+    "GyLXAeouYz3UbYUBpqgH148x47QBGrHDrJjebkirqTzp",
+    "HdgJ3M1iYgGTgGQr9YG4AACrzVsiYV51jEwN8DS2rxee"
    ]
   }
  }
