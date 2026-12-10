@@ -673,6 +673,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-10 03:07",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -1018,20 +1027,6 @@
   "HauMkEteGQcEjSbquRyoaVQyxdxLSsGGnYqGh4trbSg4": "\u904e\u53bb\u306b\u30b3\u30d4\u30fc\u3057\u305f\u3089\u640d\uff080.45\u500d\uff09"
  },
  "runners": {
-  "8ctbRatrLwS6m35mNajbDimiaM4x7bmfGTprBmZnpump": {
-   "seen": 1794263109,
-   "change_h24": 22252,
-   "early_buyers": [
-    "6HuzSNdKb7PM2cGMfE54uHndw3UPh1Hna3EAduK7Fo81",
-    "Bp8DE49o64dUVWZHPRUn3W5zHxzXv6TvV5nqDJTKfvNG",
-    "EcUpWaB3MiCJzncnbETBHDfvQLYKoPZod5HrKzZtzJwr"
-   ]
-  },
-  "HqZZhbXWm17vnY29uj4cgczNUWo9o8VLUWsN4RH8pump": {
-   "seen": 1794263144,
-   "change_h24": 3873,
-   "early_buyers": []
-  },
   "BAftaSb1HVqBn5723w72WLcXU7YASSgmVxQxJJAJpump": {
    "seen": 1794295395,
    "change_h24": 3149,
@@ -2752,6 +2747,28 @@
     "G8JUxiQkTAyZV5aXL6oTxBRkDqxhFWguibU6M2tidK89",
     "JBTbm9PXUGTSzMDqYt5TkHpsVvzMirbMqcat6q3LZpE9",
     "hGPjuWJzUbF9FDVtcesXCyKdCnE127PKPuzCMBkgMyv"
+   ]
+  },
+  "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": {
+   "seen": 1796872066,
+   "change_h24": 1912,
+   "early_buyers": []
+  },
+  "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": {
+   "seen": 1796872101,
+   "change_h24": 755,
+   "early_buyers": [
+    "3WKauV4zdc34nbSvzGowyVgHXbfupLsABSjSANVzijW1",
+    "7ZyPKJ3tyUg2GkFzoRSsa3vgQszzX8CvJe4j8qjXFQXi",
+    "9zH1abCToLTVQ1uBucqzVJMQA8fs86x4b8WHpAkkDMav",
+    "B57F2mS6tsMTGkzg1JDzjRvC37f3g4tMRJEABafJZbra",
+    "Buhsu1kHy2TrqvY7gY166GZgDwAdUFgVFW1i3k6sxiSN",
+    "CyMuen7Xsf17E1SCHcFrUKtKJCBn2j2H7gwWfhvELvfQ",
+    "DBTUCV7ZhCyxTngNyxDDK1NWp88nFW3ogDcCH28W2igs",
+    "E6KqqeGoo2Pabdxy4kQnRPecrWhsRcuf9unYcFHizVV5",
+    "G3oULLA6tsTzHMNKD2xcvUXrvg2HWZH5Xi4YhRXmhEts",
+    "GgLUp9pAzLGasefz6F679WNVvpCgZajdNAtznecJcXbh",
+    "J6FfimN8ohCZoNRi67Lni2gaK3FixbmzCaeh6idsBMUN"
    ]
   }
  }
