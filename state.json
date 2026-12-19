@@ -817,6 +817,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-19 05:17",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -2509,6 +2518,13 @@
     "GDLrLcKJKEsqr5ZZsderhTMWsP785ayABLVnQBHjkug5",
     "Gb4nK57apHg122NgU8Sk4obmXi6mzbSp6zcRTbnGtzaL",
     "MeXnpch4CY2PneTbEu6WWyao3u7hSJNwwm7577cHkfe"
+   ]
+  },
+  "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": {
+   "seen": 1797657461,
+   "change_h24": 958,
+   "early_buyers": [
+    "4kqekYG6NAU1ZL3EBNZZzeRP4yRPWC4jnPzi4gonRbZB"
    ]
   }
  }
