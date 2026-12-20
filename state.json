@@ -862,6 +862,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-20 12:22",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -1207,58 +1216,6 @@
   "HauMkEteGQcEjSbquRyoaVQyxdxLSsGGnYqGh4trbSg4": "\u904e\u53bb\u306b\u30b3\u30d4\u30fc\u3057\u305f\u3089\u640d\uff080.45\u500d\uff09"
  },
  "runners": {
-  "HF2RBPrfNBk9TxggL2cYZFEKSgirzh5HKCngLENTpump": {
-   "seen": 1795159263,
-   "change_h24": 2921,
-   "early_buyers": [
-    "47mdtfFETrTSHveLWqtr74MHNsrmgTfYcqW2m2PFHk1m",
-    "4uMVsNkGmwenLdez4ahewehd8gf8zrXpjzqCLwPK9mNN",
-    "5p9FxjCCxtjE4aGscuWn67zyHZ4ukVgusuE3LFWRaD9T",
-    "7C5tu4pX8fm3SR4SHvZ852eaJL9yccacWoJe24Upxbgw",
-    "9cbwEYGgEVjV5ysib9gDEgjuKvws3saLTWkaEPmht2uR",
-    "9kZdqNC1XnfGTWQp9moKMVeEkrqkyQwqp89CEMA94szh",
-    "Bhc3r96uFCfmHjdMufYDShZdHFVUhRBbco7WVNAJNFV7",
-    "CUYXhaUEzfdbZTcYKCXzB6L8p8wDgFzDnL5nUWYxwwDg",
-    "CbpUXWp4xKvrJoqPUGgThKGRsXpLacTUb7hwzxfpBLiQ",
-    "CwpbGhgu9v3YxRYV5ZRQr9ALK7ZAtWe3vcfhwE1JDUPt",
-    "D3TuhQe7cxZrJ6XyCgTaGssCSFDbZAXVzoHJdNsobqky",
-    "DcqSgznz1p5RWtvjEBgHTQycR9hTvZLTiLcX7RySSppx",
-    "E92KKqcgQBUW64UMC5hXa98HeBfzozwYDfBZo6szCfap",
-    "FXXWKc6n5MbywW3dpmJjVN3N36BsXpknjXZC4ZCah7rd",
-    "G1cpgzJ11T8xhspaTQZy3orpydtfyc5yCdeCeonNX614",
-    "GSiFBeuT1pr4mQE875iqdfKthCwiSvD7KrEwksEQAeSa",
-    "GckRXRtGBfX4EYxEtpWKjEfuLKV5mbPG1mRq7SDiPoN2",
-    "GtM7eEnw4Za4bkQJZM7cUPMx687hxmJvHWH9ExQLoLhe"
-   ]
-  },
-  "44DZsPNJUtUyTkELAFYdwCpe82sEt12HZKrMgK1Spump": {
-   "seen": 1795159299,
-   "change_h24": 1511,
-   "early_buyers": [
-    "2XtdAxkmmrfSb4XtTqjp1nfG9yckXbzdg5vcPkMPC6jD",
-    "3ratVuLQJv4orT1gv3hdnkhdzsQ6EG6BfVMUFEqW3bYR",
-    "3wZ9hMK5HnDEt7JjrgCix97EWZ2axj5gNsZ3h64txMrw",
-    "4ZbyassutA26N9KzHZLsHdVHRvdkageXUXqq2Tv3Hdgm",
-    "6btPy28TTG1FxyBWwabkevXeXEiPFxmzTWNEqD5dTuYU",
-    "6roqvniN9DXEU5eg8heNXnfL3yhUFchff4Fe1Basqt3f",
-    "6snG8wRSefkCayyStTXa3AiJjojKyeDMYyLG5stYsc6A",
-    "78oMsijKQYUvFfLke78k9pLzW7JVT4kDZzk1LPMhwtQ3",
-    "7tuXfeB2zUGSvARuwRRt3UofVgFiYS5j7GurkwzuhMoY",
-    "9DkWZTzYMPfvJFyKrhvWXVSbnYbSN6dn6eYhGgV2msor",
-    "9E2hTCbcA7oe4DXzGyqUBTjhoyteaKF3MY3fsjsVt4bm",
-    "BJWvydSbgrctxadWdbHUHJQHEwmeAC4GX6EBD3QeXjY5",
-    "DJxxqcRjSvVxAHN7mHPmx1ziuat7JM8yJoupwssgmRR6",
-    "DQ2fE9Cvy42DwuX3soBBCPfsBADgpgdnJjtQ4eeArqn9",
-    "EncHUu2XBpDY8RRTAe7WhPKWhRwjZcLDJ1qnfi2ChZ92",
-    "FdibXv1XyAZN7ioXNhvRPPAKHZRP41TJy7DB2rTExR9J",
-    "FnmbDU6bkxzMJMNm7Cd39c9vikSfJvYvXkUcmfbzoQkz",
-    "GHZ9kk41eKUZseLz9JEFztvofMAYysTMxruPxKijjYgd",
-    "He1Kgw75Vp8dTRVQhhuL8qWeHGfmeQtaL5KmN3uCN1ai",
-    "HsoFC9Lw3XUsSSfQnNdeebo17T3VSEjhNSyeRrGCEb2c",
-    "J6b5L2DAq7wKkPa5rCZzqFZaPcxyPeCNZ1ju9GBbtiwj",
-    "nqcssZttqoNqNZxddpYK1CCiXcNDqsPtjPnFCc2rvFR"
-   ]
-  },
   "7DQQejSWt4bgNmGFFD6QPPUA1YLoMxWhz4roN5CQjE9k": {
    "seen": 1795206335,
    "change_h24": 116,
