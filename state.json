@@ -916,6 +916,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-22 23:10",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -1261,14 +1270,6 @@
   "HauMkEteGQcEjSbquRyoaVQyxdxLSsGGnYqGh4trbSg4": "\u904e\u53bb\u306b\u30b3\u30d4\u30fc\u3057\u305f\u3089\u640d\uff080.45\u500d\uff09"
  },
  "runners": {
-  "FuKY3dk7QmpbDdQRjzbjB3G6PiCuqKNvN4dAWDpwpump": {
-   "seen": 1795376669,
-   "change_h24": 1220,
-   "early_buyers": [
-    "3G5nra3ocTWjKukpbSmcVFhMkjaRSprxPH1L3ULrRjWJ",
-    "8ZhDMsop5mksoDAKN3Xu7w22uUjUJS8JBWZ8t6LhJ4XN"
-   ]
-  },
   "E9rWKjVhHMxQkxfREr7Li8Yy46rVcWiWHoKVQAe9pump": {
    "seen": 1795419789,
    "change_h24": 16738,
