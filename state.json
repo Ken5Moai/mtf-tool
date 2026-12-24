@@ -961,6 +961,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-24 13:57",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -1306,16 +1315,6 @@
   "HauMkEteGQcEjSbquRyoaVQyxdxLSsGGnYqGh4trbSg4": "\u904e\u53bb\u306b\u30b3\u30d4\u30fc\u3057\u305f\u3089\u640d\uff080.45\u500d\uff09"
  },
  "runners": {
-  "5LDowscYVD3a6ZS4m8gCqG5nU16eLTwRXhciFi1bpump": {
-   "seen": 1795514269,
-   "change_h24": 5447,
-   "early_buyers": [
-    "3ErNYRT6iRMn7ymeXugbeZhYL99C7V2qFS9tPRyKVvSD",
-    "7eZ5HRKK17zc1HBSKzrWRmmzaCpfKikHLXE8BWePw2Zj",
-    "FRujrfXThRfGr3Lq3GUij1ZqFFjrGv5HrEodXxacNtGL",
-    "H4jmZhmj2mQX2ME3se8JstVpyCUdXBzMqoF7fuNwyEZw"
-   ]
-  },
   "4m2PS6yW2xDk5V9nJgPjnus1eguwCDSWXbA2YQeVkqxn": {
    "seen": 1795559384,
    "change_h24": 164,
@@ -2473,6 +2472,32 @@
    "early_buyers": [
     "58KFtsddZk1ZLHgWKSjyzoZWGG2FXjqb3wQP746YoPZ9",
     "GzXrn5xtPohjsufB83dJjgvgZuFNrMmLowL5iQ5JrNKJ"
+   ]
+  },
+  "EEFuUzZh52MVFtLa3hstCyQazfyJZGBY4GMEcow2pump": {
+   "seen": 1798120684,
+   "change_h24": 853,
+   "early_buyers": [
+    "3mPb1wxa8MNBXmVSiJcosK2jKWr2pH1CM5rUbbUURdGh",
+    "9iX5E37fSJ8EWkxgkhsF3b7MShUn7Cq1G2dBSVbEf7Xv",
+    "FjdowHP1Po8sY17Z7gA62ZwoSMcLR1Mba4gaDU1RVoAY",
+    "GAtoBQw8f2XacSPgyg6DjWWJtk1KyHxketDx5MtnxN8E",
+    "HnjtMDAUFvAwnifcjVvGo3ZXaJhxYvctGHQH4XWVZrRk"
+   ]
+  },
+  "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+   "seen": 1798120719,
+   "change_h24": 173,
+   "early_buyers": [
+    "2ptowqZi3pGfFpk5TBEwv3PdngUdvQuaGBNRf46gSNFh",
+    "5961bvhbsCwwvcwECseuREqMLUCCdbQmXWnX2VUU7X8i",
+    "5EjF1N9r35jiSj7knENzfEaZECgJP4k6FyWQgExSZo5U",
+    "5KYUGyP5yUV8GtczDW6k1my8iMEQgYWnHtdiChSSxfUD",
+    "9yG2DGfb3nDUqRuW5yxFfUYvBnFC92GviJPKZWCkMzmk",
+    "AGXc43zQDYLVpkGqezvg43mowieMvhiBhLYwV5M7GTmg",
+    "BGzLYcFcUZkW5GPZZAYK4Jxyf1W7aigyHQbvmKsQeeuq",
+    "HFmxWY5wxrPeLwmibqZmkDtN4KhYrfaXekxZLCgcS3Zc",
+    "HH28RG9cuDa5YERpWYTQGxAuGMjHtbtrMYgb1eqwX3A5"
    ]
   }
  }
