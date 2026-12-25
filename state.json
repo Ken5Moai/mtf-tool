@@ -988,6 +988,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-25 13:52",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -1333,34 +1342,6 @@
   "HauMkEteGQcEjSbquRyoaVQyxdxLSsGGnYqGh4trbSg4": "\u904e\u53bb\u306b\u30b3\u30d4\u30fc\u3057\u305f\u3089\u640d\uff080.45\u500d\uff09"
  },
  "runners": {
-  "GisWWjhwrSud4aFGSHvTMt85Ky14sY7LeBFCpfoFpump": {
-   "seen": 1795596010,
-   "change_h24": 4169,
-   "early_buyers": [
-    "2LfLfiz9YSwjVviTMoCiQy5aa5Se55xCdpFyQVhqG8Bm",
-    "3wAXA9t84dz2pPh2MRETVLgGqaFCGkTJVNMzg42k4rHo",
-    "4tzi1iA5huvFSidBf5sJ6MiXtw1uAjBF3YuvtoySQJVG",
-    "53y9FjrveSnsvEoiqrbjvrdz42BKK8bwkLCigdPqujEb",
-    "6FfbtFfStnYpe23SPEacadHq7f3sugGZhxkbe2sTBVtq",
-    "6PQLL5EzdnDjsWgz1uqAKj45SaPia3ZPvz1W3WSdZpTn",
-    "6krLtraFM1qcuXrQXdzpRxyRNbojA1syC2PjtHhazyZr",
-    "7i3zQw1DnJUiLnBGCvAgTHogpi6GbHSZWu3BcF5pJCoW",
-    "8vmLP2fE2wzdUevbTb183NvDg2hKA3f9tz3XscLYdFXH",
-    "9zYuiBCz9MVHGpMbLYqttJMJXWfuSKk1hty61XhrdA9z",
-    "ATa4eAjo1262jJ3eDQAggYH7QwnWezkTCzDwCGJXz9UK",
-    "AVz6LLDaRZhEkQJVyAmuXhWgVTDQV2bAnh6DkuCCmgKL",
-    "ArRC8RfFsgsEbveavxH2iGiA2bNr8eyy8PcFVsWxntJo",
-    "Bec3mmkSZsS1moimkHeYEtE9sMNDBXTiT2yKCYAg5vVH",
-    "CA6WEHoAa5Te4HzBbwZVXJ98Gyo6NfSm997xMr3imauv",
-    "CWwDzA5gxmSpZLi8uAxKprWYU7exh4PEfVmBicQcDGKN",
-    "EFvwcKsiy4qkZ8pdPtfHDiJYFzMzuHgtgCzgjriFevJQ",
-    "EYAm1vAfQFe5ZwZfj2Q7DCzFV8wSWLgG5r9AiAzLFDti",
-    "GX4Zxg14JdSXM1rRXw4sVtvsXYQmkRhVGSXHBstFMMvK",
-    "GebK2eDihRWHignbQQkPF3sVUYoMd12EhfghfQrcUqru",
-    "HdeVR7GYVU6FAYFzyLv23xtAmX9Xq8LpfZxmt1fvX6KA",
-    "s8hT6bH7UwF9evuC7tyqjojLJhe53qsKACd5Xmpbqn9"
-   ]
-  },
   "5EmvWDizkpjAXbcfCcVq69w1id8GaLzi4LLwtuSgpump": {
    "seen": 1795643071,
    "change_h24": 967,
@@ -2554,6 +2535,17 @@
     "Fvg7nexyiy9PtXrEfdrfHX55gzUxnXZC8UbhgtT9sB6e",
     "GdGVQS3jJAZMrw6iEmgWnRYQBhiRy36iZ65f7iYAfeUZ",
     "Mm4FRTCFRvCPwE6GbXwM7aD9CSkh6XFhktaV6Q2B56U"
+   ]
+  },
+  "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
+   "seen": 1798206768,
+   "change_h24": 235,
+   "early_buyers": [
+    "2QrTNHaifnfBJUzVwWfJkKSbvSfrneTnsDLfG2BDbrvh",
+    "BsrwYmew2QmyV9ZMKbcjF1uPczLKCRFCj9HCHFtKMFTi",
+    "ECpPvw7bKaQEis3a2deSkSyjm4u47DaMxLEnHS65otxz",
+    "FxdJqpPTUguQTxPV9wGpVMhcM5sNAbmAtY463LzFJ9pT",
+    "HGgTBc33zakTwbcjZ5FoCdGQrbPrs69bKfDugVfXjt6b"
    ]
   }
  }
