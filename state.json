@@ -1006,6 +1006,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-26 05:56",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -2547,6 +2556,28 @@
     "ECpPvw7bKaQEis3a2deSkSyjm4u47DaMxLEnHS65otxz",
     "FxdJqpPTUguQTxPV9wGpVMhcM5sNAbmAtY463LzFJ9pT",
     "HGgTBc33zakTwbcjZ5FoCdGQrbPrs69bKfDugVfXjt6b"
+   ]
+  },
+  "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": {
+   "seen": 1798264653,
+   "change_h24": 733,
+   "early_buyers": []
+  },
+  "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": {
+   "seen": 1798264689,
+   "change_h24": 253,
+   "early_buyers": [
+    "27HFmP7ccLadGswvQfvea4o3juLw75cPF4V6jWpHM3MX",
+    "2xsbnhLFWgobzvohNRAnYTEkrjYufsscteV8qGfGAHEJ",
+    "6vuRijCA1FS6uyx5d8itXWxdusfzuYFj6zVwnWxiBzkZ",
+    "7NNzakXLFv2VfhUuoZ9i4Uy4f63BDJcR96tMCucXa6KL",
+    "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+    "EP1da7vnQM29ntvZWrjLnqKDLH8V9JGU5XT484ZBQUBw",
+    "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+    "Fs9RN3wAsuJKPbTmtX5eek1bhW5krNH8RkQxkFAtgNfR",
+    "H7VR1Ztcq3kAMBT3Am4nNyoHvSpSeeXnV3jepRrWB2Cc",
+    "H9SaZazTkfFYgqXoEYDzfQNVLnDLph7C65BB4vX9c9Sw",
+    "HaPsc9LDT85bGKoygGET5HtcPfuxQf8nxa5aN5nDfK7z"
    ]
   }
  }
