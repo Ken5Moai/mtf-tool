@@ -1060,6 +1060,15 @@
    "before": 0.0,
    "after": 0.0,
    "open": 0
+  },
+  {
+   "start": "2026-12-28 06:41",
+   "minutes": 340,
+   "followed": 6,
+   "copies": 0,
+   "before": 0.0,
+   "after": 0.0,
+   "open": 0
   }
  ],
  "cash": 0.001674,
@@ -2553,6 +2562,53 @@
     "2NzdhjoD2B9KufPQEYxiK8V9m9sHy5TsYQ2Qx1qvtDuL",
     "87oXqv9ydw3z4Nv357REqLjog3zBfp4eY98sUMGDtTJ2",
     "FKpCC4PedN3Hx9EDjXyr3bv1eYHRxUpQRMPZDuysHXw1"
+   ]
+  },
+  "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": {
+   "seen": 1798440149,
+   "change_h24": 2331,
+   "early_buyers": [
+    "3kzcjjiE8ZgNNcQfA44u6gNGzPrRFDnwpNGusF4ot6wZ",
+    "EbBh9c8o9tGu1BJNAGAaUgJL2iCkFFtZ4oKxvgbh4wiq"
+   ]
+  },
+  "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": {
+   "seen": 1798440184,
+   "change_h24": 2032,
+   "early_buyers": [
+    "4QLoLn6M6SW65iaDV8HQ551B6ns85w51tEYGMa4YvCdf"
+   ]
+  },
+  "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": {
+   "seen": 1798440220,
+   "change_h24": 779,
+   "early_buyers": [
+    "26REMcEuCkqz3rnE7VtMymfcXRCrEDiyQRRQr93oSDj5",
+    "2g2Ffg6eot6oeMEj3PsSoHfwiuvHryzD97UQBM8hXqYy",
+    "3vdRyH3LGLjjhZEkiPyBYbXu4Xz162WjMum38id7mWG8",
+    "4G2URdQW3KABkJYirxLUXkfD8PwXAP3ou1HA4A1Z58Wj",
+    "8knNMTheNbjFbof4Dy4WqrT8jeSyqWacHxo8WE6vDXcw",
+    "9oFK7UDPwDzUdKqPVgXjHkBjh1vZzRBVAU3EzWopkVrU",
+    "CK7ZMfq68JL6oJAH4zjkqdpf11kpwdfmQEPhbhKSAb7p",
+    "F71aQFnNosVrSLzLjduiWVbHKod41Yi1XuPgkk1Ep4CM",
+    "HegsEJTGpD6JWQKHzg2j6fDYKrtSsz4sCWwej9XDiMaY",
+    "HfMAbPr9Y8hUgvnJrjhiqJx9ZnLtg1RsHT3UikpPtBQB",
+    "Hr2znTE1wyvY2mvfXRuJfjpzYwM2XePZJXMfYfR8VwCH",
+    "JD5J4hHVD1Zk1TLdmLuhPJiDc2D31fkJryx8r5XdqzBK",
+    "oR1DukmPKGNVFhefnPzZJVWEinPnP77amuMRrnddajL"
+   ]
+  },
+  "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": {
+   "seen": 1798440264,
+   "change_h24": 240,
+   "early_buyers": [
+    "7NNzakXLFv2VfhUuoZ9i4Uy4f63BDJcR96tMCucXa6KL",
+    "ATguASKK2sWsJSkoR9C9mrKvThHkisarwhNg1LthsNUA",
+    "BD9znrFXfw2TLkJvFACWCTHiPc82agdqMMTbWk4UxWKz",
+    "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+    "Fn9n3ftUzjhcmoLwXbTqJdATzamCp3xPEu4LmLSS8ELr",
+    "Fs9RN3wAsuJKPbTmtX5eek1bhW5krNH8RkQxkFAtgNfR",
+    "HaPsc9LDT85bGKoygGET5HtcPfuxQf8nxa5aN5nDfK7z"
    ]
   }
  }
